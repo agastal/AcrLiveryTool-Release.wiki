@@ -1,0 +1,50 @@
+# Layers
+
+*[Italiano](Livelli)*
+
+The livery is a stack of layers, the top one over the others. Click a layer to select it, tick it to show or hide
+it; **▲ ▼** move it, **Duplicate** and **Delete** do what they say.
+
+## Kinds of layer
+
+- **+ Paint**: an empty layer for the brush and the eraser. **Fill with the brush colour** covers it all (with a
+  mask, only where the mask shows).
+- **+ Text**: text placed on the car. Write it in the box (several lines are fine), choose the **Font** (or
+  **Load…** a .ttf, .otf or .woff), **Bold**, **Italic**, **Colour**, **Outline** and its width, **Letter spacing**.
+- **+ Image**: a PNG, JPG or SVG placed on the car: a logo, a number, a sponsor. It is projected on the body like a
+  sticker, across panels and curves.
+- **+ Texture**: a whole texture already drawn on the UV template elsewhere (in an image editor). **Alpha cut**
+  makes clear the pixels less opaque than the cut, for example the template's grey left in an exported PNG.
+
+Every car starts with its **game livery**, the **UV template** (a guide: it shows on the car but is never exported)
+and an empty **Paint** layer.
+
+## Placing images and text
+
+With the **Move** tool, drag on the car: the image follows the surface. In the layer's settings, **Width** (in
+centimetres) and **Rotation**; **On the other side too (symmetry)** repeats it mirrored on the other side so that
+text still reads; **Mirror the image** flips it.
+
+## Layer settings
+
+- **Opacity** and **Blend**: Normal, Multiply, Screen, Overlay.
+- **Material**: the layer's own **Roughness**, **Metallic** and **Clear coat**: a matte stripe on a glossy car, a
+  chrome logo.
+
+## Masks
+
+**Add mask** to hide parts of a layer without erasing them. Tick **Paint the mask**: now the brush hides and the
+eraser shows, and the hidden parts are red on the car. **Invert** swaps them, **Remove** drops the mask. A fill with
+a mask is the quickest way to paint a clean area.
+
+## Base coat
+
+Under all the layers is the car's paint, the **Base coat**: its **Colour** shows wherever the livery is clear, with
+its own **Roughness**, **Metallic** and **Clear coat roughness**. A livery can be only a base coat: hide every layer
+and choose the colour.
+
+## Windows
+
+Choose **Windows** at the top of the sidebar to paint the window banner (the windscreen strip, and on some cars the
+side or rear windows), with the same tools and layers. Where the banner is clear, the glass stays. Cars whose
+official template has no windows picture have no banner.
