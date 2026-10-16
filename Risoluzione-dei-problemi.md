@@ -3,8 +3,9 @@
 *[English](Troubleshooting)*
 
 **La preparazione delle auto dice che il gioco non è stato trovato.**
-L'app cerca Assetto Corsa Rally nelle tue librerie di Steam. Controlla che il gioco sia installato con Steam e
-che sia stato avviato almeno una volta, poi riprova.
+L'app cerca Assetto Corsa Rally nelle tue librerie di Steam. Se il gioco è altrove, clicca **Scegli la cartella
+del gioco…** e scegli la cartella *Assetto Corsa Rally* (quella che contiene `acr`). Altrimenti controlla che il
+gioco sia installato con Steam e che sia stato avviato almeno una volta, poi riprova.
 
 **La preparazione delle auto si ferma dopo un aggiornamento del gioco.**
 Un aggiornamento può cambiare la struttura dei file del gioco; allora serve un aggiornamento anche dell'app.

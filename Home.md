@@ -6,10 +6,10 @@ Un editor 3D di livree per Assetto Corsa Rally: si dipinge sull'auto, si posano 
 ![ACR Livery Tool](https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/editor-en.png)
 
 > **Nothing about you leaves your PC.** The app talks only to GitHub (updates) and reads the game's files where
-> Steam installed them. [Privacy](Privacy)
+> Steam installed them (or in the folder you choose). [Privacy](Privacy)
 >
 > **Niente che ti riguardi lascia il tuo PC.** L'app si collega solo a GitHub (aggiornamenti) e legge i file del
-> gioco dove li ha installati Steam. [Privacy](Privacy-it)
+> gioco dove li ha installati Steam (o nella cartella che scegli). [Privacy](Privacy-it)
 
 | English | Italiano |
 | --- | --- |

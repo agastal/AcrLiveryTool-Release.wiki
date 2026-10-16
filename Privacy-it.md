@@ -17,7 +17,9 @@ clicchi.
 
 ## Cosa legge e cosa scrive
 
-- Legge i file del gioco dove li ha installati Steam, per preparare le auto, e tiene il risultato in
-  `%LOCALAPPDATA%\acr-livery-tool\cars` sul tuo PC.
+- Legge i file del gioco dove li ha installati Steam, o nella cartella che scegli, per preparare le auto, e tiene
+  il risultato in `%LOCALAPPDATA%\acr-livery-tool\cars` sul tuo PC.
+- Tiene le sue impostazioni (lingua, ultima auto, la cartella del gioco che hai scelto, posizione e dimensione della
+  finestra) in `%APPDATA%\com.acrliverytool.app` e `%LOCALAPPDATA%\com.acrliverytool.app`.
 - Scrive solo lì, in `Documenti\My Games\acr\Liveries\` quando esporti, e nei file di progetto che salvi.
 - Niente del gioco è incluso nell'app né viene inviato da qualche parte.

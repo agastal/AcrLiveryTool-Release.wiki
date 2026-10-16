@@ -3,8 +3,9 @@
 *[Italiano](Risoluzione-dei-problemi)*
 
 **Preparing the cars says the game was not found.**
-The app looks for Assetto Corsa Rally in your Steam libraries. Make sure the game is installed through Steam and
-has been started at least once, then try again.
+The app looks for Assetto Corsa Rally in your Steam libraries. If the game is somewhere else, click **Choose the
+game folder…** and pick the *Assetto Corsa Rally* folder (the one with `acr` inside). Otherwise make sure the game
+is installed through Steam and has been started at least once, then try again.
 
 **Preparing the cars stopped after a game update.**
 An update can change how the game's files are laid out; the app then needs an update of its own. Check for updates

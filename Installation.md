@@ -5,7 +5,8 @@
 ## Requirements
 
 - Windows 10 or 11, 64-bit.
-- Assetto Corsa Rally installed through **Steam** (the app finds it in your Steam libraries).
+- Assetto Corsa Rally installed through **Steam** (the app finds it in your Steam libraries, or you choose its
+  folder).
 - A graphics card that runs the game is more than enough. The editor works on 4096×4096 textures, the size the
   game uses; it needs about 1-2 GB of video memory.
 - About 800 MB of disk space: 50 MB for the app, about 700 MB for the prepared cars.
@@ -24,6 +25,10 @@ The app ships no part of the game. On first start it shows **Preparing the cars*
 the game**. It reads the 18 cars from your installation (bodies, windows, their own liveries and the official UV
 templates) and keeps them in `%LOCALAPPDATA%\acr-livery-tool\cars`. It takes a few minutes; the window shows what
 it is doing, then the editor opens on a car.
+
+The panel shows the game folder it reads from (*Game: …*). If the game is not in your Steam libraries, or you have
+more than one copy, click **Choose the game folder…** and pick the *Assetto Corsa Rally* folder (or the `acr`
+folder inside it). The app remembers it.
 
 Do it again after a game update that changes the cars: in the **Car** list of the top bar, choose **Prepare the
 cars again from the game…**.

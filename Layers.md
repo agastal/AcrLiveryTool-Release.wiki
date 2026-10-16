@@ -3,7 +3,10 @@
 *[Italiano](Livelli)*
 
 The livery is a stack of layers, the top one over the others. Click a layer to select it, tick it to show or hide
-it; **▲ ▼** move it, **Duplicate** and **Delete** do what they say.
+it; **▲ ▼** move it, **Duplicate** (two sheets) and **Delete** (the bin) do what they say.
+
+The buttons below the list are icons: a brush, a T, a picture and a grid with a small **+** add a Paint, Text,
+Image or Texture layer. Hover a button to see its name.
 
 ## Kinds of layer
 

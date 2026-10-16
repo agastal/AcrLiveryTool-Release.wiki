@@ -3,7 +3,11 @@
 *[English](Layers)*
 
 La livrea è una pila di livelli, quello in alto sopra gli altri. Clicca un livello per selezionarlo, spuntalo per
-mostrarlo o nasconderlo; **▲ ▼** lo spostano, **Duplica** ed **Elimina** fanno quello che dicono.
+mostrarlo o nasconderlo; **▲ ▼** lo spostano, **Duplica** (due fogli) ed **Elimina** (il cestino) fanno quello
+che dicono.
+
+I pulsanti sotto l'elenco sono icone: un pennello, una T, un'immagine e una griglia con un piccolo **+** aggiungono
+un livello di Pittura, Testo, Immagine o Texture. Passa il mouse su un pulsante per vederne il nome.
 
 ## Tipi di livello
 
