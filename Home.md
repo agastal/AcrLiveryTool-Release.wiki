@@ -24,6 +24,7 @@ Un editor 3D di livree per Assetto Corsa Rally: si dipinge sull'auto, si posano 
 
 Download: [Releases](https://github.com/agastal/AcrLiveryTool-Release/releases/latest).
 Race with your livery / Corri con la tua livrea: [ACRK Challenge](https://ch.acrkhotlap.workers.dev/invite).
+Support it with a donation / Sostienila con una donazione: [PayPal](https://www.paypal.com/paypalme/agastalink).
 
 *Unofficial community project, not affiliated with Assetto Corsa Rally, its developers or its publisher. / Progetto
 non ufficiale della community, non affiliato ad Assetto Corsa Rally, ai suoi sviluppatori o al suo editore.*
