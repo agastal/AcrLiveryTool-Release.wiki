@@ -9,6 +9,20 @@ che dicono.
 I pulsanti sotto l'elenco sono icone: un pennello, una T, un'immagine e una griglia con un piccolo **+** aggiungono
 un livello di Pittura, Testo, Immagine o Texture. Passa il mouse su un pulsante per vederne il nome.
 
+<table><tr>
+<td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-it.png" alt="La barra laterale con i pulsanti numerati" width="374"></td>
+<td valign="top"><ol start="8">
+<li><b>Visibile</b>: la casella mostra o nasconde il livello.</li>
+<li><b>+ Pittura</b>: un livello nuovo da dipingere.</li>
+<li><b>+ Testo</b>: una scritta da posare sull'auto.</li>
+<li><b>+ Immagine</b>: un logo o un'immagine (PNG, JPG, SVG).</li>
+<li><b>+ Texture</b>: una texture intera già disegnata sul template UV.</li>
+<li><b>Sposta su · giù</b>: l'ordine dei livelli: quello in alto copre gli altri.</li>
+<li><b>Duplica</b>: copia il livello selezionato.</li>
+<li><b>Elimina</b>: elimina il livello selezionato (Ctrl+Z lo riporta).</li>
+</ol></td>
+</tr></table>
+
 ## Tipi di livello
 
 - **+ Pittura**: un livello vuoto per pennello e gomma. **Riempi col colore del pennello** lo copre tutto (con una
@@ -42,6 +56,10 @@ lato in modo che le scritte restino leggibili; **Specchia l'immagine** la capovo
 **Aggiungi maschera** per nascondere parti di un livello senza cancellarle. Spunta **Dipingi la maschera**: ora il
 pennello nasconde e la gomma mostra, e sull'auto le parti nascoste sono rosse. **Inverti** le scambia, **Rimuovi**
 toglie la maschera. Un riempimento con una maschera è il modo più rapido per dipingere una zona pulita.
+
+Lo strumento **Parti** (P) crea la maschera con un clic: il cofano, una portiera, un paraurti si vedono, il resto
+è nascosto (vedi [Dipingere](Dipingere#strumenti)). Una maschera fatta così si ritocca con **Dipingi la maschera**
+come ogni altra.
 
 ## Base coat
 

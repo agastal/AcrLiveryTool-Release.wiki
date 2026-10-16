@@ -6,24 +6,61 @@
 
 - **Top bar**: the *File*, *Edit* and *App* menus, undo/redo, the **Car** you are working on.
 - **Sidebar**: **Body** or **Windows** (the window banner, on the cars that have one), the tools, the layers, the
-  selected layer's settings, the base coat and, last, **Export to the game…**.
+  selected layer's settings, the base coat and, at the bottom and always in sight, **Export to the game…**.
 - **UV view** (top right of the car): shows the texture you are building, flat, as the game will read it.
+
+<table><tr>
+<td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-en.png" alt="The sidebar with the buttons numbered" width="374"></td>
+<td valign="top"><ol>
+<li><b>Undo · Redo</b>: Ctrl+Z · Ctrl+Y.</li>
+<li><b>Body · Windows</b>: what you paint: the body or the window banner (only on the cars that have one: the game gives a windows template for 11 cars of 18).</li>
+<li><b>View (V)</b>: turns the car, paints nothing.</li>
+<li><b>Brush (B)</b>: paints on the selected paint layer.</li>
+<li><b>Eraser (E)</b>: erases from the selected paint layer.</li>
+<li><b>Move (M)</b>: drag on the car: moves the selected image or text.</li>
+<li><b>Parts (P)</b>: shows the selected layer only on some parts: hood, doors, bumpers…</li>
+<li><b>Visible</b>: the box shows or hides the layer.</li>
+<li><b>+ Paint</b>: a new layer to paint on.</li>
+<li><b>+ Text</b>: text to place on the car.</li>
+<li><b>+ Image</b>: a logo or picture (PNG, JPG, SVG).</li>
+<li><b>+ Texture</b>: a whole texture already drawn on the UV template.</li>
+<li><b>Move up · down</b>: the order of the layers: the top one covers the others.</li>
+<li><b>Duplicate</b>: copies the selected layer.</li>
+<li><b>Delete</b>: deletes the selected layer (Ctrl+Z brings it back).</li>
+</ol></td>
+</tr></table>
 
 ## Moving around
 
-| | View tool | Brush, Eraser, Move |
+| | View tool | Brush, Eraser, Move, Parts |
 | --- | --- | --- |
 | Turn | left button | right button |
 | Zoom | wheel | wheel |
 | Pan | right or middle button | middle button |
 
+To look at the car square on: **1**, **3**, **7** (numpad or top row) show it from the front, the right side and the
+top; with **Ctrl** from the back, the left side and below. **Alt + drag** on the car, with any tool: the view jumps
+to the nearest of those six, and nothing is painted.
+
 ## Tools
+
+The tool buttons are icons: two turning arrows, a brush, an eraser, four arrows, a selection with a pointer. Hover
+one to see its name and key.
 
 - **View** (V): turns the car; nothing is painted.
 - **Brush** (B) and **Eraser** (E): paint on the selected *paint* layer, straight on the car. The brush is a sphere
   in 3D: a stroke goes across doors, fenders and bumpers without seams, even where the template splits them. It
   paints only the side of the panel facing you.
 - **Move** (M): drag on the car to move the selected image or text.
+- **Parts** (P): click a part of the car (the hood, a door, a bumper, a window…) and the selected layer shows only
+  there; Shift+click hides a part again. The first click gives the layer a mask; hidden parts are red on the car
+  while the tool is on. The status line names the part under the pointer.
+  - **Whole part**: the whole piece the game fits and deforms on its own (door, hood, bumper, fender, mirror…).
+    Without it, or on the body shell (roof, sides, pillars), a click takes one piece of surface.
+  - **The other side too**: the matching part on the other side of the car as well.
+
+  Then **Fill with the brush colour**, the brush, images and texts of that layer stay inside the parts. See
+  [Layers](Layers#masks).
 
 ## Brush settings
 

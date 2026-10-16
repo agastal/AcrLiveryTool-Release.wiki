@@ -8,6 +8,20 @@ it; **▲ ▼** move it, **Duplicate** (two sheets) and **Delete** (the bin) do 
 The buttons below the list are icons: a brush, a T, a picture and a grid with a small **+** add a Paint, Text,
 Image or Texture layer. Hover a button to see its name.
 
+<table><tr>
+<td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-en.png" alt="The sidebar with the buttons numbered" width="374"></td>
+<td valign="top"><ol start="8">
+<li><b>Visible</b>: the box shows or hides the layer.</li>
+<li><b>+ Paint</b>: a new layer to paint on.</li>
+<li><b>+ Text</b>: text to place on the car.</li>
+<li><b>+ Image</b>: a logo or picture (PNG, JPG, SVG).</li>
+<li><b>+ Texture</b>: a whole texture already drawn on the UV template.</li>
+<li><b>Move up · down</b>: the order of the layers: the top one covers the others.</li>
+<li><b>Duplicate</b>: copies the selected layer.</li>
+<li><b>Delete</b>: deletes the selected layer (Ctrl+Z brings it back).</li>
+</ol></td>
+</tr></table>
+
 ## Kinds of layer
 
 - **+ Paint**: an empty layer for the brush and the eraser. **Fill with the brush colour** covers it all (with a
@@ -39,6 +53,9 @@ text still reads; **Mirror the image** flips it.
 **Add mask** to hide parts of a layer without erasing them. Tick **Paint the mask**: now the brush hides and the
 eraser shows, and the hidden parts are red on the car. **Invert** swaps them, **Remove** drops the mask. A fill with
 a mask is the quickest way to paint a clean area.
+
+The **Parts** tool (P) makes the mask with a click: the hood, a door, a bumper show, the rest is hidden (see
+[Painting](Painting#tools)). A mask made this way can be touched up with **Paint the mask** like any other.
 
 ## Base coat
 

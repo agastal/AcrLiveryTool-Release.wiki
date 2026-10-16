@@ -6,24 +6,62 @@
 
 - **Barra in alto**: i menu *File*, *Modifica* e *App*, annulla/ripeti, l'**Auto** su cui lavori.
 - **Barra laterale**: **Carrozzeria** o **Vetri** (il banner sui vetri, sulle auto che lo hanno), gli strumenti, i
-  livelli, le impostazioni del livello selezionato, il base coat e, per ultimo, **Esporta nel gioco…**.
+  livelli, le impostazioni del livello selezionato, il base coat e, in fondo e sempre visibile, **Esporta nel gioco…**.
 - **Vista UV** (in alto a destra sull'auto): mostra la texture che stai costruendo, distesa, come la leggerà il gioco.
+
+<table><tr>
+<td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-it.png" alt="La barra laterale con i pulsanti numerati" width="374"></td>
+<td valign="top"><ol>
+<li><b>Annulla · Ripeti</b>: Ctrl+Z · Ctrl+Y.</li>
+<li><b>Carrozzeria · Vetri</b>: cosa dipingi: la carrozzeria o il banner sui vetri (solo sulle auto che lo hanno: il gioco dà un template dei vetri per 11 auto su 18).</li>
+<li><b>Vista (V)</b>: ruota l'auto, non dipinge.</li>
+<li><b>Pennello (B)</b>: dipinge sul livello di pittura selezionato.</li>
+<li><b>Gomma (E)</b>: cancella dal livello di pittura selezionato.</li>
+<li><b>Sposta (M)</b>: trascina sull'auto: sposta l'immagine o il testo selezionato.</li>
+<li><b>Parti (P)</b>: mostra il livello selezionato solo su alcune parti: cofano, portiere, paraurti…</li>
+<li><b>Visibile</b>: la casella mostra o nasconde il livello.</li>
+<li><b>+ Pittura</b>: un livello nuovo da dipingere.</li>
+<li><b>+ Testo</b>: una scritta da posare sull'auto.</li>
+<li><b>+ Immagine</b>: un logo o un'immagine (PNG, JPG, SVG).</li>
+<li><b>+ Texture</b>: una texture intera già disegnata sul template UV.</li>
+<li><b>Sposta su · giù</b>: l'ordine dei livelli: quello in alto copre gli altri.</li>
+<li><b>Duplica</b>: copia il livello selezionato.</li>
+<li><b>Elimina</b>: elimina il livello selezionato (Ctrl+Z lo riporta).</li>
+</ol></td>
+</tr></table>
 
 ## Muoversi
 
-| | Strumento Vista | Pennello, Gomma, Sposta |
+| | Strumento Vista | Pennello, Gomma, Sposta, Parti |
 | --- | --- | --- |
 | Ruotare | tasto sinistro | tasto destro |
 | Zoom | rotella | rotella |
 | Spostare la vista | tasto destro o centrale | tasto centrale |
 
+Per guardare l'auto dritta: **1**, **3**, **7** (tastierino o riga dei numeri) la mostrano di fronte, dal lato
+destro e dall'alto; con **Ctrl** dal retro, dal lato sinistro e dal basso. **Alt + trascina** sull'auto, con
+qualunque strumento: la vista scatta sulla più vicina di queste sei, senza dipingere.
+
 ## Strumenti
+
+I pulsanti degli strumenti sono icone: due frecce che girano, un pennello, una gomma, quattro frecce, una selezione
+con un puntatore. Passaci sopra per vederne il nome e il tasto.
 
 - **Vista** (V): ruota l'auto; non dipinge niente.
 - **Pennello** (B) e **Gomma** (E): dipingono sul livello di *pittura* selezionato, direttamente sull'auto. Il
   pennello è una sfera in 3D: un tratto passa su porte, parafanghi e paraurti senza cuciture, anche dove il template
   li divide. Dipinge solo il lato del pannello rivolto verso di te.
 - **Sposta** (M): trascina sull'auto per spostare l'immagine o il testo selezionato.
+- **Parti** (P): clicca una parte dell'auto (il cofano, una portiera, un paraurti, un vetro…) e il livello
+  selezionato si vede solo lì; Maiusc+clic nasconde di nuovo una parte. Il primo clic crea al livello una maschera;
+  mentre lo strumento è attivo le parti nascoste sono rosse sull'auto. La barra di stato dice il nome della parte
+  sotto il puntatore.
+  - **Parte intera**: tutto il pezzo che il gioco monta e deforma da solo (portiera, cofano, paraurti, parafango,
+    specchietto…). Senza, o sulla scocca (tetto, fiancate, montanti), un clic prende un pezzo di superficie.
+  - **Anche l'altro lato**: anche la parte corrispondente dall'altro lato dell'auto.
+
+  Poi **Riempi col colore del pennello**, il pennello, le immagini e i testi di quel livello restano dentro le
+  parti. Vedi [Livelli](Livelli#maschere).
 
 ## Impostazioni del pennello
 

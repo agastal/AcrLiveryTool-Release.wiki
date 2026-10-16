@@ -19,8 +19,11 @@ progetto.
 
 | Tasti | |
 | --- | --- |
-| V, B, E, M | Vista, Pennello, Gomma, Sposta |
+| V, B, E, M, P | Vista, Pennello, Gomma, Sposta, Parti |
+| Maiusc+clic (Parti) | nasconde la parte invece di mostrarla |
 | [ e ] | pennello più piccolo / più grande |
+| 1, 3, 7 (tastierino o riga dei numeri) | vista di fronte, lato destro, dall'alto; con Ctrl: retro, lato sinistro, dal basso |
+| Alt + trascina sull'auto | la vista scatta sulla più vicina tra fronte, retro, lati, sopra, sotto (non si dipinge) |
 | Ctrl+Z, Ctrl+Y (o Ctrl+Shift+Z) | annulla, ripeti |
 | Ctrl+S, Ctrl+Shift+S | salva, salva come |
 | Ctrl+O | apri un progetto |

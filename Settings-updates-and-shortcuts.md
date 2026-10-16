@@ -18,8 +18,11 @@ only a setup signed by its publisher), closes, installs and opens again. Save yo
 
 | Keys | |
 | --- | --- |
-| V, B, E, M | View, Brush, Eraser, Move |
+| V, B, E, M, P | View, Brush, Eraser, Move, Parts |
+| Shift+click (Parts) | hide the part instead of showing it |
 | [ and ] | smaller / larger brush |
+| 1, 3, 7 (numpad or top row) | front, right side, top view; with Ctrl: back, left side, bottom |
+| Alt + drag on the car | the view jumps to the nearest of front, back, sides, top, bottom (nothing is painted) |
 | Ctrl+Z, Ctrl+Y (or Ctrl+Shift+Z) | undo, redo |
 | Ctrl+S, Ctrl+Shift+S | save, save as |
 | Ctrl+O | open a project |
