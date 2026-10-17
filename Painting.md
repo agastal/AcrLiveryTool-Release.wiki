@@ -4,16 +4,16 @@
 
 ## The screen
 
-- **Top bar**: the *File*, *Edit* and *App* menus, undo/redo, the **Car** you are working on.
-- **Sidebar**: **Body** or **Windows** (the window banner, on the cars that have one), the tools, the layers, the
-  selected layer's settings, the base coat and, at the bottom and always in sight, **Export to the game…**.
-- **UV view** (top right of the car): shows the texture you are building, flat, as the game will read it.
+- **Top bar**: the *File*, *Edit*, *View* and *App* menus, undo/redo, the **Car** you are working on, **Body** or
+  **Windows** (the window banner, on the cars that have one) and, on the right, **Export to the game…**.
+- **Sidebar**: the tools, the layers, the selected layer's settings and the base coat.
+- **UV view** (*View → UV view*, or the **U** key): shows in a box over the car the texture you are building, flat,
+  as the game will read it. It is off at start.
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-en.png" alt="The sidebar with the buttons numbered" width="374"></td>
 <td valign="top"><ol>
 <li><b>Undo · Redo</b>: Ctrl+Z · Ctrl+Y.</li>
-<li><b>Body · Windows</b>: what you paint: the body or the window banner (only on the cars that have one: the game gives a windows template for 11 cars of 18).</li>
 <li><b>View (V)</b>: turns the car, paints nothing.</li>
 <li><b>Brush (B)</b>: paints on the selected paint layer.</li>
 <li><b>Eraser (E)</b>: erases from the selected paint layer.</li>
@@ -64,13 +64,20 @@ one to see its name and key.
 
 ## Brush settings
 
+- **Brush**: ten ready-made brushes, each with its preview: Hard round, Soft round, Spray, Chalk, Bristles,
+  Marker, Calligraphy nib, Spatter, Stipple, Stars. They set the tip and the variations; colour, radius and opacity
+  stay yours, and everything can be changed afterwards.
 - **Colour**, **Radius** (in centimetres on the car; `[` and `]` change it), **Opacity**.
-- **Tip**: **Round** (with **Hardness**), **Spray** (speckles: **Density** and **Grain** in millimetres) or
-  **Stamp** (star, square, stripe, splat, or **Load…** any image: its transparent parts, or light parts if it has no
+- **Tip**: **Round** (with **Hardness**), **Spray** (speckles: **Density** and **Grain** in millimetres), **Chalk**
+  (a grain fixed on the car, like rough paper: **Density** and **Grain**) or **Stamp** (star, square, stripe, splat,
+  bristles, marker, nib, or **Load…** any image: its transparent parts, or light parts if it has no
   transparency, do not paint).
 - **Variations**: **Spacing** between dabs, **Rotation**, **Follows the stroke**, **Random rotation**, **Random
   size**, **Scatter**.
 - **Left/right symmetry**: every dab is painted on the other side of the car too.
+- **Pen pressure**, with a drawing tablet (shown after the pen's first touch): **Radius follows pen pressure** and
+  **Minimum radius**, the radius when the pen barely touches. On a Wacom tablet *Use Windows Ink* must be on in its
+  properties: without it the pen arrives as a mouse, with no pressure.
 
 Within one stroke the paint does not build up past its opacity: go over it with a new stroke to darken it.
 

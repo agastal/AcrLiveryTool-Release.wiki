@@ -2,7 +2,7 @@
 
 *[Italiano](Esportare-nel-gioco)*
 
-**Export to the game…** (last button of the sidebar, *File → Export to the game…*, Ctrl+E) opens a small window:
+**Export to the game…** (the orange button at the top right, *File → Export to the game…*, Ctrl+E) opens a small window:
 
 - **Livery name**: the name the game shows in its livery list. Exporting again with the same name replaces it.
 - **Game names, flags and rally logo**: the stickers the game adds by itself (driver and co-driver names, flags,

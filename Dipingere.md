@@ -4,16 +4,16 @@
 
 ## Lo schermo
 
-- **Barra in alto**: i menu *File*, *Modifica* e *App*, annulla/ripeti, l'**Auto** su cui lavori.
-- **Barra laterale**: **Carrozzeria** o **Vetri** (il banner sui vetri, sulle auto che lo hanno), gli strumenti, i
-  livelli, le impostazioni del livello selezionato, il base coat e, in fondo e sempre visibile, **Esporta nel gioco…**.
-- **Vista UV** (in alto a destra sull'auto): mostra la texture che stai costruendo, distesa, come la leggerà il gioco.
+- **Barra in alto**: i menu *File*, *Modifica*, *Vista* e *App*, annulla/ripeti, l'**Auto** su cui lavori,
+  **Carrozzeria** o **Vetri** (il banner sui vetri, sulle auto che lo hanno) e, a destra, **Esporta nel gioco…**.
+- **Barra laterale**: gli strumenti, i livelli, le impostazioni del livello selezionato e il base coat.
+- **Vista UV** (*Vista → Vista UV*, o il tasto **U**): mostra in un riquadro sull'auto la texture che stai
+  costruendo, distesa, come la leggerà il gioco. All'avvio è spenta.
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-it.png" alt="La barra laterale con i pulsanti numerati" width="374"></td>
 <td valign="top"><ol>
 <li><b>Annulla · Ripeti</b>: Ctrl+Z · Ctrl+Y.</li>
-<li><b>Carrozzeria · Vetri</b>: cosa dipingi: la carrozzeria o il banner sui vetri (solo sulle auto che lo hanno: il gioco dà un template dei vetri per 11 auto su 18).</li>
 <li><b>Vista (V)</b>: ruota l'auto, non dipinge.</li>
 <li><b>Pennello (B)</b>: dipinge sul livello di pittura selezionato.</li>
 <li><b>Gomma (E)</b>: cancella dal livello di pittura selezionato.</li>
@@ -65,13 +65,20 @@ con un puntatore. Passaci sopra per vederne il nome e il tasto.
 
 ## Impostazioni del pennello
 
+- **Pennello**: dieci pennelli pronti, ognuno con la sua anteprima: Tondo duro, Tondo morbido, Spruzzo, Gesso,
+  Setole, Pennarello, Pennino calligrafico, Schizzi, Puntinato, Stelle. Impostano punta e variazioni; colore, raggio
+  e opacità restano i tuoi, e tutto si può ritoccare dopo.
 - **Colore**, **Raggio** (in centimetri sull'auto; `[` e `]` lo cambiano), **Opacità**.
-- **Punta**: **Tonda** (con **Durezza**), **Spruzzo** (puntini: **Densità** e **Grana** in millimetri) o **Timbro**
-  (stella, quadrato, riga, schizzo, oppure **Carica…** un'immagine qualsiasi: le parti trasparenti, o chiare se non
+- **Punta**: **Tonda** (con **Durezza**), **Spruzzo** (puntini: **Densità** e **Grana** in millimetri), **Gesso**
+  (una grana ferma sull'auto, come carta ruvida: **Densità** e **Grana**) o **Timbro** (stella, quadrato, riga,
+  schizzo, setole, pennarello, pennino, oppure **Carica…** un'immagine qualsiasi: le parti trasparenti, o chiare se non
   ha trasparenza, non dipingono).
 - **Variazioni**: **Spaziatura** tra le pennellate, **Rotazione**, **Segue la direzione del tratto**, **Rotazione
   casuale**, **Dimensione casuale**, **Dispersione**.
 - **Simmetria sinistra/destra**: ogni pennellata viene dipinta anche sull'altro lato dell'auto.
+- **Pressione della penna**, con una tavoletta grafica (compare dopo il primo tocco della penna): **Il raggio segue la
+  pressione della penna** e **Raggio minimo**, il raggio quando la penna sfiora appena. Su una tavoletta Wacom
+  serve *Usa Windows Ink* attivo nelle sue proprietà: senza, la penna arriva come un mouse, senza pressione.
 
 In un tratto il colore non si accumula oltre la sua opacità: ripassa con un tratto nuovo per scurire.
 

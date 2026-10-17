@@ -2,7 +2,7 @@
 
 *[English](Export-to-the-game)*
 
-**Esporta nel gioco…** (ultimo pulsante della barra laterale, *File → Esporta nel gioco…*, Ctrl+E) apre una piccola
+**Esporta nel gioco…** (il pulsante arancione in alto a destra, *File → Esporta nel gioco…*, Ctrl+E) apre una piccola
 finestra:
 
 - **Nome livrea**: il nome che il gioco mostra nell'elenco delle livree. Riesportando con lo stesso nome la si
