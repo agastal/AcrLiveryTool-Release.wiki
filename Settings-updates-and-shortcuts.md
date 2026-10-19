@@ -19,6 +19,7 @@ only a setup signed by its publisher), closes, installs and opens again. Save yo
 | Keys | |
 | --- | --- |
 | V, B, E, G, M, P | View, Brush, Eraser, Gradient, Move, Parts |
+| Shift + drag, Ctrl + drag (Move) | resize, turn the image or text (Ctrl+Shift: steps of 15°) |
 | Shift+click (Parts) | hide the part instead of showing it |
 | [ and ] | smaller / larger brush |
 | Shift + click (or drag) with the brush or eraser | a straight line from the end of the last stroke |
