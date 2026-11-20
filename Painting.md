@@ -60,7 +60,8 @@ one to see its name and key.
   it stays; a click without a drag does nothing. When you are painting the layer's mask, the gradient hides the
   layer at the start and leaves it as it was at the end: the layer fades out.
 - **Move** (M): drag on the car to move the selected image or text; **Shift** + drag makes it larger or smaller,
-  **Ctrl** + drag turns it (press Shift too for steps of 15°).
+  **Ctrl** + drag turns it (press Shift too for steps of 15°). A click on an image or a text on the car selects its
+  layer (highlighted in the layer list).
 - **Parts** (P): click a part of the car (the hood, a door, a bumper, a window…) and the selected layer shows only
   there; Shift+click hides a part again. The first click gives the layer a mask; hidden parts are red on the car
   while the tool is on. The status line names the part under the pointer.

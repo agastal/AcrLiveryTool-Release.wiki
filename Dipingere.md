@@ -60,7 +60,8 @@ con un puntatore. Passaci sopra per vederne il nome e il tasto.
   rilascio resta; un clic senza trascinare non fa niente. Se stai dipingendo la maschera del livello, la sfumatura
   nasconde il livello al punto di partenza e lo lascia com'era alla fine: il livello sfuma via.
 - **Sposta** (M): trascina sull'auto per spostare l'immagine o il testo selezionato; **Maiusc** + trascina lo
-  ingrandisce o rimpicciolisce, **Ctrl** + trascina lo ruota (premendo anche Maiusc, a passi di 15°).
+  ingrandisce o rimpicciolisce, **Ctrl** + trascina lo ruota (premendo anche Maiusc, a passi di 15°). Un clic su
+  un'immagine o un testo dell'auto ne seleziona il livello (evidenziato nell'elenco dei livelli).
 - **Parti** (P): clicca una parte dell'auto (il cofano, una portiera, un paraurti, un vetro…) e il livello
   selezionato si vede solo lì; Maiusc+clic nasconde di nuovo una parte. Il primo clic crea al livello una maschera;
   mentre lo strumento è attivo le parti nascoste sono rosse sull'auto. La barra di stato dice il nome della parte
