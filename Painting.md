@@ -68,6 +68,17 @@ one to see its name and key.
     Without it, or on the body shell (roof, sides, pillars), a click takes one piece of surface.
   - **The other side too**: the matching part on the other side of the car as well.
 
+  Three modes, at the top of the tool's box:
+  - **Parts**: a click takes a part, as above.
+  - **Pen**: draw a closed path over the car, as in an illustration program. Click for a corner point, click and
+    drag for a curved one; click the first point to close it, then **Show inside** (Enter) or **Hide inside**
+    (Shift+Enter). Drag points and handles to adjust it (Alt: one handle alone); Backspace removes the last point,
+    **Clear** (Esc) starts again. The area is taken as you see it, so an aligned view (1, 3, 7) works best.
+    **Visible surfaces only**: off, the path also takes what lies behind, through the car. **The other side too**
+    works here as well.
+  - **Colour**: click a colour on the car; the selected layer shows where the layers under it have that colour
+    (Shift+click: it hides there). **Tolerance** says how different a colour may be. Clicks add up.
+
   Then **Fill with the brush colour**, the brush, images and texts of that layer stay inside the parts. See
   [Layers](Layers#masks).
 

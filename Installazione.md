@@ -22,7 +22,7 @@
 ## Primo avvio: preparare le auto
 
 L'app non contiene niente del gioco. Al primo avvio mostra **Preparare le auto**: clicca **Prepara le auto dal
-gioco**. Legge le 18 auto dalla tua installazione (carrozzerie, vetri, le loro livree e i template UV ufficiali) e
+gioco**. Legge le 20 auto dalla tua installazione (carrozzerie, vetri, le loro livree e i template UV ufficiali) e
 le tiene in `%LOCALAPPDATA%\acr-livery-tool\cars`. Ci vuole qualche minuto; la finestra mostra cosa sta facendo, poi
 l'editor si apre su un'auto.
 

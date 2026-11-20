@@ -69,6 +69,17 @@ con un puntatore. Passaci sopra per vederne il nome e il tasto.
     specchietto…). Senza, o sulla scocca (tetto, fiancate, montanti), un clic prende un pezzo di superficie.
   - **Anche l'altro lato**: anche la parte corrispondente dall'altro lato dell'auto.
 
+  Tre modi, in cima al riquadro dello strumento:
+  - **Parti**: un clic prende una parte, come sopra.
+  - **Penna**: disegna un percorso chiuso sopra l'auto, come in un programma di illustrazione. Clic per un punto
+    d'angolo, clic e trascina per uno curvo; clic sul primo punto per chiuderlo, poi **Mostra dentro** (Invio) o
+    **Nascondi dentro** (Maiusc+Invio). Trascina punti e maniglie per correggerlo (Alt: una maniglia sola);
+    Backspace toglie l'ultimo punto, **Cancella** (Esc) ricomincia. La zona vale come la vedi: meglio da una vista
+    allineata (1, 3, 7). **Solo le superfici visibili**: spento, il percorso prende anche ciò che sta dietro,
+    attraverso l'auto. Anche qui vale **Anche l'altro lato**.
+  - **Colore**: clicca un colore dell'auto; il livello selezionato si vede dove i livelli sotto hanno quel colore
+    (Maiusc+clic: lì si nasconde). **Tolleranza** dice quanto può essere diverso. I clic si sommano.
+
   Poi **Riempi col colore del pennello**, il pennello, le immagini e i testi di quel livello restano dentro le
   parti. Vedi [Livelli](Livelli#maschere).
 
