@@ -18,7 +18,8 @@ only a setup signed by its publisher), closes, installs and opens again. Save yo
 
 | Keys | |
 | --- | --- |
-| V, B, E, G, M, P | View, Brush, Eraser, Gradient, Move, Parts |
+| V, B, E, G, S, M, P | View, Brush, Eraser, Gradient, Shape, Move, Parts |
+| Esc (Shape) | let go of the selected shape and draw a new one |
 | Shift + drag, Ctrl + drag (Move) | resize, turn the image or text (Ctrl+Shift: steps of 15°) |
 | Shift+click (Parts) | hide the part instead of showing it |
 | [ and ] | smaller / larger brush |

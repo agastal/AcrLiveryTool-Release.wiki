@@ -18,6 +18,7 @@
 <li><b>Pennello (B)</b>: dipinge sul livello di pittura selezionato.</li>
 <li><b>Gomma (E)</b>: cancella dal livello di pittura selezionato.</li>
 <li><b>Sfumatura (G)</b>: riempie il livello di pittura da un colore a un altro.</li>
+<li><b>Forma (S)</b>: disegna una figura che diventa un livello, modificabile quando vuoi.</li>
 <li><b>Sposta (M)</b>: trascina sull'auto: sposta l'immagine o il testo selezionato.</li>
 <li><b>Parti (P)</b>: mostra il livello selezionato solo su alcune parti: cofano, portiere, paraurti…</li>
 <li><b>Visibile</b>: la casella mostra o nasconde il livello.</li>
@@ -33,7 +34,7 @@
 
 ## Muoversi
 
-| | Strumento Vista | Pennello, Gomma, Sfumatura, Sposta, Parti |
+| | Strumento Vista | Pennello, Gomma, Sfumatura, Forma, Sposta, Parti |
 | --- | --- | --- |
 | Ruotare | tasto sinistro | tasto destro |
 | Zoom | rotella | rotella |
@@ -59,6 +60,22 @@ con un puntatore. Passaci sopra per vederne il nome e il tasto.
   colori. Con **Simmetria sinistra/destra** l'altro lato dell'auto è uguale. Mentre trascini la vedi sull'auto, al
   rilascio resta; un clic senza trascinare non fa niente. Se stai dipingendo la maschera del livello, la sfumatura
   nasconde il livello al punto di partenza e lo lascia com'era alla fine: il livello sfuma via.
+- **Forma** (S): disegna una figura sull'auto, come con la **Penna** dello strumento Parti: clic per un punto
+  d'angolo, clic e trascina per uno curvo, clic sul primo punto per chiuderla (Backspace toglie l'ultimo punto mentre
+  disegni). La figura chiusa diventa un livello **forma** a sé, sopra il livello selezionato. Con un livello forma
+  selezionato e questo strumento attivo puoi trascinarne punti e maniglie (Alt: una maniglia sola) e cambiarne
+  **Colore** e **Riempimento** quando vuoi; ogni modifica è un passo di annulla, e un clic su un'altra forma la
+  prende. **Nuova forma** (Esc) ne comincia un'altra; **Vista della forma** rimette la vista da cui l'hai disegnata
+  (la forma vale come la vedi, quindi meglio da una vista allineata, 1, 3, 7). Riempimenti:
+  - **Pieno**: il colore.
+  - **Retino a puntini**: puntini del colore, trasparenti in mezzo. **Passo** (mm) tra i puntini, **Puntini** la
+    loro grandezza (al 100% si toccano), **Sfumatura** li rimpicciolisce attraverso la forma verso **Direzione** (come
+    vedi l'auto: 0° verso destra, 90° verso il basso). Per l'effetto di una grafica stampata, metti una forma a
+    retino sopra una piena.
+  - **Carbonio**, **Gesso**, **Spruzzo**: le stesse trame dei pennelli, con **Grana** (e **Densità**).
+
+  **Simmetria sinistra/destra** e **Solo le superfici visibili** funzionano come per il pennello e la Penna.
+  Opacità, fusione, maschera e materiale sono nelle impostazioni del livello, come per ogni livello.
 - **Sposta** (M): trascina sull'auto per spostare l'immagine o il testo selezionato; **Maiusc** + trascina lo
   ingrandisce o rimpicciolisce, **Ctrl** + trascina lo ruota (premendo anche Maiusc, a passi di 15°). Un clic su
   un'immagine o un testo dell'auto ne seleziona il livello (evidenziato nell'elenco dei livelli).
@@ -86,15 +103,17 @@ con un puntatore. Passaci sopra per vederne il nome e il tasto.
 
 ## Impostazioni del pennello
 
-- **Pennello**: undici pennelli pronti, ognuno con la sua anteprima: Tondo duro, Tondo morbido, Spruzzo, Gesso,
-  Fibra di carbonio, Setole, Pennarello, Pennino calligrafico, Schizzi, Puntinato, Stelle. Impostano punta e variazioni; colore, raggio
+- **Pennello**: dodici pennelli pronti, ognuno con la sua anteprima: Tondo duro, Tondo morbido, Spruzzo, Gesso,
+  Fibra di carbonio, Retino a puntini, Setole, Pennarello, Pennino calligrafico, Schizzi, Puntinato, Stelle. Impostano punta e variazioni; colore, raggio
   e opacità restano i tuoi, e tutto si può ritoccare dopo.
 - **Colore**, **Raggio** (in centimetri sull'auto; `[` e `]` lo cambiano), **Opacità**. Un cerchio sotto il
   puntatore mostra dove e quanto largo dipinge il pennello (due con la simmetria).
 - **Punta**: **Tonda** (con **Durezza**), **Spruzzo** (puntini: **Densità** e **Grana** in millimetri), **Gesso**
   (una grana ferma sull'auto, come carta ruvida: **Densità** e **Grana**), **Carbonio** (una trama di fibra di
   carbonio nel colore del pennello: grigio scuro per il carbonio classico; **Grana** è la larghezza di un filo; poi
-  **Riempi col colore del pennello** riempie di carbonio) o **Timbro** (stella, quadrato, riga,
+  **Riempi col colore del pennello** riempie di carbonio), **Retino** (puntini, più piccoli verso il bordo morbido del
+  pennello: una sfumatura a retino; **Grana** è la distanza tra i puntini, e **Riempi col colore del pennello**
+  riempie a puntini) o **Timbro** (stella, quadrato, riga,
   schizzo, setole, pennarello, pennino, oppure **Carica…** un'immagine qualsiasi: le parti trasparenti, o chiare se non
   ha trasparenza, non dipingono).
 - **Variazioni**: **Spaziatura** tra le pennellate, **Rotazione**, **Segue la direzione del tratto**, **Rotazione
@@ -102,7 +121,7 @@ con un puntatore. Passaci sopra per vederne il nome e il tasto.
 - **Linee dritte**: Maiusc + clic traccia una linea dritta dalla fine dell'ultimo tratto al punto cliccato; tenendo
   premuto si vede la linea mentre la si sposta, e resta dove si lascia il pulsante. Con Maiusc già premuto al primo
   tratto, la linea parte dal punto premuto. È dritta come la si vede: segue la carrozzeria sotto di essa.
-- **Simmetria sinistra/destra**: ogni pennellata viene dipinta anche sull'altro lato dell'auto.
+- **Simmetria sinistra/destra**: ogni pennellata viene dipinta anche sull'altro lato dell'auto (i timbri speculari).
 - **Pressione della penna**, con una tavoletta grafica (compare dopo il primo tocco della penna): **Il raggio segue la
   pressione della penna** e **Raggio minimo**, il raggio quando la penna sfiora appena. Su una tavoletta Wacom
   serve *Usa Windows Ink* attivo nelle sue proprietà: senza, la penna arriva come un mouse, senza pressione.

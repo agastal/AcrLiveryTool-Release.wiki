@@ -18,6 +18,7 @@
 <li><b>Brush (B)</b>: paints on the selected paint layer.</li>
 <li><b>Eraser (E)</b>: erases from the selected paint layer.</li>
 <li><b>Gradient (G)</b>: fills the paint layer from one colour to another.</li>
+<li><b>Shape (S)</b>: draws a figure that becomes a layer, editable whenever you like.</li>
 <li><b>Move (M)</b>: drag on the car: moves the selected image or text.</li>
 <li><b>Parts (P)</b>: shows the selected layer only on some parts: hood, doors, bumpers…</li>
 <li><b>Visible</b>: the box shows or hides the layer.</li>
@@ -33,7 +34,7 @@
 
 ## Moving around
 
-| | View tool | Brush, Eraser, Gradient, Move, Parts |
+| | View tool | Brush, Eraser, Gradient, Shape, Move, Parts |
 | --- | --- | --- |
 | Turn | left button | right button |
 | Zoom | wheel | wheel |
@@ -59,6 +60,21 @@ one to see its name and key.
   With **Left/right symmetry** the other side of the car is the same. While you drag it shows on the car, on release
   it stays; a click without a drag does nothing. When you are painting the layer's mask, the gradient hides the
   layer at the start and leaves it as it was at the end: the layer fades out.
+- **Shape** (S): draw a figure on the car, as with the Parts tool's **Pen**: click for a corner point, click and
+  drag for a curved one, click the first point to close it (Backspace removes the last point while you draw). The
+  closed figure becomes a **shape** layer of its own, above the selected layer. With a shape layer selected and
+  this tool on you can drag its points and handles (Alt: one handle alone) and change its **Colour** and **Fill**
+  at any time; each change is one undo step, and a click on another shape takes it. **New shape** (Esc) starts
+  another one; **Shape's view** puts back the view you drew it from (the shape is taken as you see it, so an aligned
+  view, 1, 3, 7, works best). Fills:
+  - **Solid**: the colour.
+  - **Halftone dots**: dots of the colour, see-through between them. **Spacing** (mm) between the dots, **Dots**
+    their size (at 100% they touch), **Fade** makes them smaller across the shape towards **Direction** (as you see
+    the car: 0° to the right, 90° down). For the look of a printed graphic, put a dots shape over a solid one.
+  - **Carbon**, **Chalk**, **Spray**: the same textures as the brushes, with **Grain** (and **Density**).
+
+  **Left/right symmetry** and **Visible surfaces only** work as for the brush and the Pen. Opacity, blend, mask
+  and material are in the layer's settings, as for any layer.
 - **Move** (M): drag on the car to move the selected image or text; **Shift** + drag makes it larger or smaller,
   **Ctrl** + drag turns it (press Shift too for steps of 15°). A click on an image or a text on the car selects its
   layer (highlighted in the layer list).
@@ -85,15 +101,16 @@ one to see its name and key.
 
 ## Brush settings
 
-- **Brush**: eleven ready-made brushes, each with its preview: Hard round, Soft round, Spray, Chalk, Carbon
-  fibre, Bristles, Marker, Calligraphy nib, Spatter, Stipple, Stars. They set the tip and the variations; colour, radius and opacity
+- **Brush**: twelve ready-made brushes, each with its preview: Hard round, Soft round, Spray, Chalk, Carbon
+  fibre, Halftone dots, Bristles, Marker, Calligraphy nib, Spatter, Stipple, Stars. They set the tip and the variations; colour, radius and opacity
   stay yours, and everything can be changed afterwards.
 - **Colour**, **Radius** (in centimetres on the car; `[` and `]` change it), **Opacity**. A circle under the pointer
   shows where and how wide the brush paints (two with the symmetry).
 - **Tip**: **Round** (with **Hardness**), **Spray** (speckles: **Density** and **Grain** in millimetres), **Chalk**
   (a grain fixed on the car, like rough paper: **Density** and **Grain**), **Carbon** (a carbon fibre weave in the
   brush's colour: dark grey for classic carbon; **Grain** is the width of a strand; **Fill with the brush colour**
-  then fills with carbon) or **Stamp** (star, square, stripe, splat,
+  then fills with carbon), **Halftone** (dots, smaller towards the brush's soft edge: a halftone fade; **Grain** is
+  the spacing between the dots, and **Fill with the brush colour** fills with dots) or **Stamp** (star, square, stripe, splat,
   bristles, marker, nib, or **Load…** any image: its transparent parts, or light parts if it has no
   transparency, do not paint).
 - **Variations**: **Spacing** between dabs, **Rotation**, **Follows the stroke**, **Random rotation**, **Random
@@ -101,7 +118,7 @@ one to see its name and key.
 - **Straight lines**: Shift + click draws a straight line from the end of the last stroke to the point clicked; held
   down, the line shows while it moves, and it stays where the button is let go. With no stroke yet, the line starts
   where it was pressed. It is straight as seen: it follows the body under it.
-- **Left/right symmetry**: every dab is painted on the other side of the car too.
+- **Left/right symmetry**: every dab is painted on the other side of the car too (stamps as mirror images).
 - **Pen pressure**, with a drawing tablet (shown after the pen's first touch): **Radius follows pen pressure** and
   **Minimum radius**, the radius when the pen barely touches. On a Wacom tablet *Use Windows Ink* must be on in its
   properties: without it the pen arrives as a mouse, with no pressure.

@@ -10,7 +10,7 @@ Image or Texture layer. Hover a button to see its name.
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-en.png" alt="The sidebar with the buttons numbered" width="374"></td>
-<td valign="top"><ol start="8">
+<td valign="top"><ol start="9">
 <li><b>Visible</b>: the box shows or hides the layer.</li>
 <li><b>+ Paint</b>: a new layer to paint on.</li>
 <li><b>+ Text</b>: text to place on the car.</li>
@@ -41,8 +41,13 @@ and an empty **Paint** layer.
 ## Placing images and text
 
 With the **Move** tool, drag on the car: the image follows the surface. In the layer's settings, **Width** (in
-centimetres) and **Rotation** (or, on the car, **Shift** + drag to resize and **Ctrl** + drag to turn); **On the other side too (symmetry)** repeats it mirrored on the other side so that
-text still reads; **Mirror the image** flips it.
+centimetres) and **Rotation** (or, on the car, **Shift** + drag to resize and **Ctrl** + drag to turn); **On the other side too (symmetry)** repeats it on the other side as a mirror image (an arrow points forward on
+both sides); text stays readable, and **Readable on the other side (not mirrored)** does the same for an image with
+writing in it. **Mirror the image** flips it.
+
+**Shape** layers are made with the **Shape** tool, which also edits them (see [Painting](Painting)); in the layer's
+settings, **Edit shape** turns that tool on for the selected shape and **Shape's view** puts back the view it was
+drawn from.
 
 ## Layer settings
 

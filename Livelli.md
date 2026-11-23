@@ -11,7 +11,7 @@ un livello di Pittura, Testo, Immagine o Texture. Passa il mouse su un pulsante 
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-it.png" alt="La barra laterale con i pulsanti numerati" width="374"></td>
-<td valign="top"><ol start="8">
+<td valign="top"><ol start="9">
 <li><b>Visibile</b>: la casella mostra o nasconde il livello.</li>
 <li><b>+ Pittura</b>: un livello nuovo da dipingere.</li>
 <li><b>+ Testo</b>: una scritta da posare sull'auto.</li>
@@ -44,8 +44,13 @@ esportato) e un livello di **Pittura** vuoto.
 
 Con lo strumento **Sposta**, trascina sull'auto: l'immagine segue la superficie. Nelle impostazioni del livello,
 **Larghezza** (in centimetri) e **Rotazione** (oppure, sull'auto, **Maiusc** + trascina per ridimensionare e
-**Ctrl** + trascina per ruotare); **Anche sull'altro lato (simmetria)** la ripete specchiata sull'altro
-lato in modo che le scritte restino leggibili; **Specchia l'immagine** la capovolge.
+**Ctrl** + trascina per ruotare); **Anche sull'altro lato (simmetria)** la ripete speculare sull'altro
+lato (una freccia punta in avanti su entrambi i fianchi); i testi restano leggibili, e **Sull'altro lato leggibile
+(non speculare)** fa lo stesso per un'immagine con una scritta. **Specchia l'immagine** la capovolge.
+
+I livelli **forma** si fanno con lo strumento **Forma**, che li modifica anche (vedi [Dipingere](Dipingere)); nelle
+impostazioni del livello, **Modifica forma** attiva quello strumento sulla forma selezionata e **Vista della forma**
+rimette la vista da cui è stata disegnata.
 
 ## Impostazioni del livello
 

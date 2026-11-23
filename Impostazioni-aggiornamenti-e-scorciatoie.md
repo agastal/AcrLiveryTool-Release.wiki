@@ -19,7 +19,8 @@ progetto.
 
 | Tasti | |
 | --- | --- |
-| V, B, E, G, M, P | Vista, Pennello, Gomma, Sfumatura, Sposta, Parti |
+| V, B, E, G, S, M, P | Vista, Pennello, Gomma, Sfumatura, Forma, Sposta, Parti |
+| Esc (Forma) | lascia la forma selezionata e ne disegna una nuova |
 | Maiusc + trascina, Ctrl + trascina (Sposta) | ridimensiona, ruota l'immagine o il testo (Ctrl+Maiusc: a passi di 15°) |
 | Maiusc+clic (Parti) | nasconde la parte invece di mostrarla |
 | [ e ] | pennello più piccolo / più grande |
