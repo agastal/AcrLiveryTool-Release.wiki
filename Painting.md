@@ -9,6 +9,9 @@
 - **Sidebar**: the tools, the layers, the selected layer's settings and the base coat.
 - **UV view** (*View → UV view*, or the **U** key): shows in a box over the car the texture you are building, flat,
   as the game will read it. It is off at start.
+- **Night light pods** (*View → Night light pods*): shows or hides the extra lights mounted for night stages, which
+  sit in front of the bumper or bonnet. They are hidden at start, so you can paint behind them; the app remembers
+  your choice, and the livery's icon shows them anyway.
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-en.png" alt="The sidebar with the buttons numbered" width="374"></td>

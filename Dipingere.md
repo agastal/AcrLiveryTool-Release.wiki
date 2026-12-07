@@ -9,6 +9,9 @@
 - **Barra laterale**: gli strumenti, i livelli, le impostazioni del livello selezionato e il base coat.
 - **Vista UV** (*Vista → Vista UV*, o il tasto **U**): mostra in un riquadro sull'auto la texture che stai
   costruendo, distesa, come la leggerà il gioco. All'avvio è spenta.
+- **Fari supplementari da notte** (*Vista → Fari supplementari da notte*): mostra o nasconde i fari montati per le
+  prove notturne, che stanno davanti al paraurti o al cofano. All'avvio sono nascosti, così puoi dipingere dietro;
+  l'app ricorda la scelta, e l'icona della livrea li mostra comunque.
 
 <table><tr>
 <td valign="top"><img src="https://github.com/agastal/AcrLiveryTool-Release/raw/main/media/panel-it.png" alt="La barra laterale con i pulsanti numerati" width="374"></td>
